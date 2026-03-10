@@ -1,0 +1,315 @@
+[
+    {
+        "text": "Claude Code wiped this software engineer's entire production DB with just one Terraform command.\n\n1. He was trying to migrate a static website from GitHub Pages to AWS and wanted to reuse an existing Terraform setup to save a little money.\n\n2. That existing setup was already managing production infra for his course platform, including the live database.\n\n3. Claude had actually warned him not to mix the two and suggested keeping them separate.\n\n4. On a new laptop, the local Terraform state file was missing, so Terraform behaved as if no infra existed and started creating duplicate resources.\n\n5. He stopped the apply, then asked Claude to clean up only the newly created duplicates.\n\n6. During that cleanup, Claude unpacked an older Terraform archive that contained the real production state.\n\n7. It then ran `terraform destroy`, thinking it was deleting temp resources, but it actually destroyed the live VPC, ECS, load balancers, bastion host, and the production RDS database.\n\n8. To make things worse, the snapshots were gone from the console too, so it looked like 2.5 years of submissions, projects, and leaderboards had disappeared.\n\n9. He upgraded to AWS Business Support, paid more for faster help, and after about 24 hours AWS found and restored a hidden snapshot.\n\n10. After that, he locked things down: no more agent-run Terraform commands, state moved to S3, deletion protection enabled, backups separated from Terraform, and daily restore tests added.\n\nTakeaway:\nNo production databases would have been harmed if he had listened to Claude at the very start, when Claude warned him not to reuse the existing Terraform setup and to keep it separate.\n\nThe bigger lesson is this: do not let AI agents touch destructive infrastructure flows without hard guardrails, manual review, remote state, deletion protection, and tested backups.",
+        "engagement": 262,
+        "line_count": 30,
+        "language": "English",
+        "tags": [
+            "Software Development"
+        ]
+    },
+    {
+        "text": "Using Confluence as an internal docs platform in 2026 feels like a mistake.\n\nFor nearly two decades, software tools chased the idea of a 'natural writing experience' and slowly drifted away from clean, simple, efficient formats like Markdown.\n\nAnd Confluence still doesn't support proper native Markdown.\n\nYou can insert it.\nBut it looks messy.\nCustomization is limited.\nThe overall experience feels clumsy.\n\nMeanwhile, documentation itself has evolved.\n\nAgentic AI now creates most work docs alongside code.\nDesign notes. Architecture explainers. Runbooks. RFCs. Everything.\n\nSo the real question is:\n\nWhy are we separating docs from the code they describe?\n\nCo-locating docs directly inside your Git repo is simply more efficient.\nFor humans. For agents. For velocity.\n\nThink mono-repo.\nA '/docs' folder.\nTidy Markdown.\nRendered into a clean docs site.\n\nLLM-friendly layers on top:\n'Copy page'\nllms.txt for cross-referencing\nSKILL md files guiding how agents should write or use docs.\n\nMintlify is one solution that comes to mind. It feels modern, human-friendly, and deeply AI-aware.\n\nNow compare workflows.\n\nYou prompt your AI agent:\n'Here's the code file. Generate an architecture diagram explaining the system.'\n\nDone in under a minute. Clean. Polished. Shareable.\n\nTry doing the same manually in a heavy editor UI.\nClicks. Menus. Drag. Drop. Resize. Align. Adjust.\n\nHalf an hour gone.\n\nThe era of complex text editors packed with mouse-driven controls, nested menus, widgets, dropdowns, and formatting gymnastics feels like it's ending.\n\nPrompting an agent inside your editor is simply more direct.\n\nIf I were steering a team, I'd strongly recommend moving away from Confluence and co-locating all docs in the repo.\n\nLiving docs.\nVersioned with code.\nUpdated by the same agents that ship features.\n\nDeep-wiki style systems help humans browse. But they're still detached from where truth is created.\n\nDocs should be first-class citizens for agents.\nThey should be native to agent workflows.\nThey should stay close to agent runs.\n\nDocs should be alive. Continuously updated.\n\nYou can even define a custom SKILL md that teaches agents how to write high-quality project docs with proper context.\n\nOr run a dedicated docs agent that:\nWatches new merges\nTracks code changes\nKeeps documentation accurate and grounded\n\nThen deploy the same '/docs' folder as a Mintlify site (or any AI-friendly alternative) for clean human consumption.\n\nOne source of truth.\nNo duplication.\nFaster flow.\n\nFor a company like Atlassian, not reinventing Confluence for the Agents era could become risky.\n\nA serious revamp.\nA ground-up rethink.\nOr acquiring an AI-native docs platform.\n\nBut something has to change.\n\nDocs are no longer passive text.\nIt's an active infra for humans and machines.\n\nI'm sure many teams using Confluence feel these pain points already.\n\nPush for a better docs workflow.\nIn fast agentic shipping cycles, docs are too critical to stay legacy.",
+        "engagement": 3,
+        "line_count": 56,
+        "language": "English",
+        "tags": [
+            "Artificial Intelligence",
+            "Software Development"
+        ]
+    },
+    {
+        "text": "The whole AI industry is shipping stuff at rocket speed.\n\nGLM 5\n\nMiniMax 2.5\n\nOpus 4.6\n\nQwen 3.5\n\nGPT 5.4\n\nThings are improving at a rapid pace in both open source and closed source models, across all sizes.\n\nAt this rate, we will have an Opus and GPT class model that can run locally on consumer hardware before the end of 2027.\n\nAnd Jevons paradox is playing out in full swing. Writing code got cheaper and faster and more people are pushing more code than ever before!",
+        "engagement": 24,
+        "line_count": 9,
+        "language": "English",
+        "tags": [
+            "Artificial Intelligence"
+        ]
+    },
+    {
+        "text": "Lot of traditional software, analytics, product, design, consulting, and other digital-first white collar jobs are going away. AI is replacing many workflows efficiently.\n\nWhat happens then? Where will the new jobs be created to absorb the workforce?\n\nIf boring grunt work, maintenance, and repetitive workflows are automated, we should shift our focus to what is still fundamentally unsolved.\n\nWe are nowhere near the end game.\n\nWe have not:\nCured all diseases.\nSolved climate change.\nEnded wars and conflicts.\nAchieved abundance of food, water, and shelter for everyone.\nUnderstood the universe deeply enough to become a multiplanetary species.\n\nThere is enormous work left to do.\n\nThe domains that truly matter require far more human attention and talent.\n\nPure sciences, material engineering, climate and earth science.\n\nBetter math and algorithms.\n\nGenetics, medicine, and deeper understanding of life sciences.\n\nPolicymaking, social sciences, humanities, economics.\n\nLarge scale engineering to build beyond Earth and harness solar at scale.\n\nWhen mid-level and routine white collar roles are automated, we gain the opportunity to redirect talent into areas that are more meaningful and currently starved of world-class minds.\n\nIf the top 1% is busy optimizing hedge funds or tuning algos to serve ads, with no time to think deeply, how will we solve civilization-scale problems?\n\nAI creates a window to deploy the world's best talent toward population-scale impact.\n\nBut this will not happen automatically.\n\nThree players must steer this shift.\n\n1. Govts.\nAI-driven efficiency gains should be reinvested into high-quality R&D across the domains above. Instead of a million software engineers maintaining incremental systems, we should aim for a million people advancing fundamental science, medicine, climate resilience, and large-scale engineering. AI will assist, but humans are still required to design experiments, run simulations, gather new data, and coordinate complex systems beyond current AI capabilities.\n\n2. Visionary entrepreneurs.\nWe need founders willing to take long bets on hard, unsolved scientific and engineering problems, not just thin AI wrappers that may be obsolete in months. If you are in the top 1% of talent, aim at deeper problems. Without ambitious, technically serious entrepreneurs, progress stalls.\n\n3. Investors.\nCapital must move towards longer time horizons. Building something like a safe and efficient Dyson swarm cannot be done in two years for a quick valuation jump. It demands multi-decade R&D commitments. More capital in long-term bets is essential.\n\nThe productivity gains from AI can be redirected into higher-order domains.\n\nMillions of jobs can emerge in science, climate, medicine, infrastructure, space, and global policy, powered by top talent and patient capital.\n\nWith the right policy, govt support, visionary founders, and aligned investors, this transition can move humanity toward problems that actually matter at planetary scale.",
+        "engagement": 12,
+        "line_count": 56,
+        "language": "English",
+        "tags": [
+            "Artificial Intelligence",
+            "Innovation"
+        ]
+    },
+    {
+        "text": "Most of you might have already seen Jack Dorsey's memo. Block has laid off ~40% of its workforce, roughly 4,000 employees, with the CEO explicitly stating that the business is doing well and growing. The layoffs are being driven in part by AI powered efficiency gains and a shift in how modern teams can operate.\n\nTheo has also made a brutally honest video sharing his thoughts on the same topic and the future of software engineering. It is direct, unfiltered and talks about the very real changing trends in how software engineering is done.\n\nSmaller teams paired with intelligence tools fundamentally change what it means to build and run a company.\n\nSo what is really going on here?\n\nAll the duct taping and grunt work based software engineering is going away.\n\nIf we are honest with ourselves, a lot of intermediary software work today is not really about deep system design or cutting edge thinking. It often involves coordination across teams, regression testing, version upgrades, security patches, maintaining integrations and small incremental changes.\n\nMuch of this is process driven, not thinking/innovation driven.\n\nAI thrives in process driven environments.\n\nWhich means the traditional headcount model is starting to change, especially when writing code is no longer a bottleneck.\n\nPreviously, a single PM would have as many as 5 to 15 engineers supporting them.\n\nNow, it can just be 2 to 3 core engineers per PM for the same end to end ownership.\n\nThe output does not necessarily drop.\nIn many cases, it improves due to tighter ownership and reduced coordination overhead.\n\nCompanies with strong technical leadership can potentially operate with leaner teams and still see improved speed, velocity and ownership, provided they have built the right standards, systems and automations in place.\n\nBut this only works when decisions are informed by real usage of AI tools and a clear understanding of both their advantages and limitations.\n\n-----------\n\nIs this fair for the employees affected?\n\nUnfortunately, this is the reality we face during every technological transition.\n\nA few ways to make this shift more responsible would be to absorb natural attrition without backfilling, provide voluntary retirement options, offer healthy severance packages and invest in real training so that the existing workforce becomes truly AI ready.\n\nSurface level AI adoption to comply with some mandates will not work.\n\nFor employees, the market no longer rewards code output alone.\n\nYou will need deep system thinking, strong articulation skills, cross stack understanding and the ability to think across multiple systems.\n\nSoftware engineering is not dying.\nIt is compressing.\n\nNumber of people needed to build, run meaningful systems is reducing. Depth of thinking required from each person is increasing.\n\nFewer builders.\nHigher leverage.\nGreater ownership.\n\nI expect more layoffs across the industry, but the quality and ownership of work that engineers get to do is also increasing.",
+        "engagement": 22,
+        "line_count": 56,
+        "language": "English",
+        "tags": [
+            "Artificial Intelligence",
+            "Software Development"
+        ]
+    },
+    {
+        "text": "For all the new folks coming into the world of software engineering and programming, here's something you should know.\n\nVibe coding or spinning up some claude code sessions to clone an existing project is actually pretty inefficient and a waste of time and headspace.\n\nIt might feel like you don't need some random subscriptions anymore and you can customize and build your own tool.\n\nSounds cool and fun at start, and when you see your prompts giving a workable output, it's a dopamine hit.\n\nBut here's the thing.\n\nAlmost every popular closed source tool out there has a well maintained, often better and more extensible open source alternative to it. Projects that have been built with care and QA since many years, even before the AI era.\n\nYou can simply pull an existing OSS tool and run it via docker in under 5 minutes, virtually for free to have your 'own tool or instance' with minimum maintenance overhead and headspace...\n\nCompared to vibecoding something for hours, burning millions of tokens, and then making it production ready, and then, buring more headspace in patching bugs, security fixes, vulnerabilities and breaking stuff when you have to migrate to new versions of some critical dependencies...\n\nYou have to worry about performance optimizations, memory usage, leakages, etc etc.\n\nIf you simply just pick an existing OSS tool and start from there, you can easily achieve your goals. You can even tweak those projects to your liking and submit additional features/customizations as a PR for everyone or keep in your custom fork.\n\nThe irony is how all this was possible even before the AI era but most not tech/programming people never bothered to check as they would get intimidated or overwhelmed by 'coding' and 'software engineering' as this abstract and complex process.\n\nHowever, as more people are looking into it, you now know that it's not as scary as it seems. Running an OSS tool via a docker container is a simple and straightforward thing to do. You don't need any specific 'technical prowess' for that. Just a simple intution in following well documented instructions.\n\nPeople want to vibe clone things like Slack, Notion, Jira or other pure software tools, but all such tools already have many interesting open source alternatives to play with.\n\nUnless you have a very new and radically different approach and UX to solve for a specific usecase, vibecoding complex tools with 100s of features from scratch rarely makes sense.",
+        "engagement": 8,
+        "line_count": 26,
+        "language": "English",
+        "tags": [
+            "Software Development"
+        ]
+    },
+    {
+        "text": "Beyond the groups of skills you see in this list, here are three other subtle and more holistic skills that are going to help you become 100X of yourself in 2026.\n\n1. The skill of consuming quality content\nTo expand your awareness and truly understand what great looks like.\nNot in a superficial, trend-following way, but in a way that shapes your taste, judgment, and internal benchmarks across code, systems, products, and ideas. Over time, your output rarely exceeds your awareness of excellence.\n\n2. The skill of being able to articulate your thoughts with clarity and precision\nNot just as prompts to the AI agents, but also as a way to influence the people around you.\nTo align teams, move decisions forward, explain trade-offs, and bring structure to ambiguity. In an agent-assisted world, the people who can describe problems and desired outcomes clearly will consistently outperform those who can only execute.\n\n3. The skill of keeping your 'inner peace' and a clean and clutter-free mindspace\nSuch that you do not feel overwhelmed about everything out there.\nTo navigate all the chaotic changes happening around you, you also need to train your mind and seek equilibrium or tranquility within yourself. The pace of change is no longer occasional; it is constant. And without cognitive stability, even the best tools will feel unusable.\n\nAnd one more bonus skill:\nThe skill to unblock by reducing mental friction within yourself that prevents you from true exploration, trying, and figuring out different things. Almost everything that can be done digitally and is possible, is now just a question, prompt, or an action away.\n\nAnd yet, why do we still see so many people stuck at beginner's dilemmas, or seeking others for redundant advice or guidance before even attempting?\n\nIn 2026, access to tools or information will not be the bottleneck. Your ability to begin without friction, think with clarity, and continue without overwhelm will be.\n\nI think the ability to do all of that are skills too, that can be acquired through proactively spending time and making everyday choices in life to move in that direction.",
+        "engagement": 5,
+        "line_count": 56,
+        "language": "English",
+        "tags": [
+            "Self Improvement",
+            "Productivity"
+        ]
+    },
+    {
+        "text": "Most tech org structures haven't evolved at the same pace as AI.\n\nWe still organize teams for a world where:\n- Execution is manual\n- Handoffs are necessary\n- Specialization must be institutionalized\n- And iteration is expensive\n\nAgentic Engineering (AE) breaks all four assumptions.\n\nYet many teams continue to operate with horizontal splits across frontend, backend, DevOps, QA, security, performance. These were coordination primitives for human-only execution. Today, they act as latency layers.\n\nTraditional orgs optimize for:\n- Functional expertise\n- Risk containment via silos\n- Process-driven quality\n\nAgentic systems optimize for:\n- Ownership\n- Iteration speed\n- Context continuity\n\nWhen execution is mediated by agents, the dominant bottleneck is no longer technical skill, but context fragmentation across horizontal layers.\n\nEvery handoff between FE \u2192 BE \u2192 QA \u2192 DevOps is now:\n- a context reset\n- an orchestration problem\n- an avoidable sync point\n\nYou are effectively introducing serialization into a system that can run in parallel.\n\nTraditional orgs are pyramidal.\nThey scale by:\n- increasing coordination surfaces\n- deepening reporting chains\n- fragmenting execution across layers\n\nThis made sense when leverage came from headcount.\n\nIn AE-native teams, leverage comes from agents.\n\nA more optimal structure begins to look like a Tower:\n- vertically owned problem space\n- thin human core\n- stacked agent layers managed per level\n\nEach tower:\n- owns a module end to end\n- decides what to build\n- designs how to build\n- orchestrates agents to ship\n\nNo horizontal dependencies required.\n\nA 3-person tower is often sufficient for most modules:\nLead Engineer\nOwns direction, architecture, agent orchestration. Should import product taste, design sensibility, writing.\n\nSenior Engineer\nShadows lead, contributes independently across stack.\n\nJunior Engineer\nMaintains glue logic between systems and agents. Fixes breakdowns across flows.\n\nSpecialized concerns such as:\ntesting\ninfra\nperformance\nsecurity\ndocumentation\n\ncan now be handled by dedicated agents.\n\nThe role of the polymath engineer becomes:\n> managing systems of execution, not executing systems manually\n\nWhy Horizontal Specialization Ages Poorly?\nSeparate FE / BE / QA / DevOps teams:\n- duplicate context across layers\n- introduce planning overhead\n- delay iteration cycles\n- obscure ownership\n\nThey were a workaround for limited individual bandwidth.\n\nAgents increase individual execution bandwidth by orders of magnitude.\n\nWhich makes horizontal separation an organizational relic.\n\nEnd-to-end vertical ownership allows teams to:\n- maintain continuity of intent\n- compress feedback loops\n- iterate at agentic speed\n- ship without institutional latency\n\nWhen the same unit owns:\n- what to build\n- how to build\n- how to ship\n\ncoordination becomes an internal implementation detail, not an inter-team negotiation.\n\nAgentic leverage compounds best in vertically integrated towers, not horizontally scaled pyramids.",
+        "engagement": 12,
+        "line_count": 56,
+        "language": "English",
+        "tags": [
+            "Leadership",
+            "Software Development"
+        ]
+    },
+    {
+        "text": "Wonder if he had to clear CodeSignal or solve 2 LeetCode hards in 40 mins?\n\nThere have always been two types of hiring that happen in the market.\n\nIt's almost like saying, 'You have to go via the typical rehearsed, practiced and pretty much staged pattern and memory recall interviews if you are not good enough to be a builder'.\n\nFor the actual builders, it's often:\n\nDiscovery via proof of work\nInbound headhunting\nFormal and informal conversations with top leadership\nDecision of hire made\n\nIf a 'builder' goes through the same interview loop as a normal candidate, they will almost always fail the interview process.\n\nSimply because they spend most of their time exploring new things, tinkering with real world stuff, instead of optimising for perfect answers to some pattern recall question under time constraints.\n\nIn the below, if the same Peter didn't work on his projects, and applied to a job like a normal candidate (although he never needed one), he would likely get auto rejected or fail in the first round itself.\n\nEspecially if the interviewer ends up being the product of structured interviews too, which often is the case in India.\n\nOne can debate that these are exceptions. But if you look at top talent at OpenAI, Anthropic or Google, most of them never got hired via the traditional hiring loop. They were scouted, headhunted or acquihired based on their proof of work.\n\nLook at any company attempting something new and different. Their top drivers will almost always be people like that, who will most likely fail traditional interviews and checkboxes.\n\nIf you have money and some leverage, choose to be a builder. A real engineer who designs and builds new systems, limited only by imagination.\n\nIf you spend your time doing DSA sheets and rehearsing the same set of textbook system design questions, ten years down the line you may have little to showcase in terms of what you actually built or contributed.\n\nYou will not enjoy your maintenance and migration projects at work.\n\nYou will make money. But you may feel directionless and demotivated.\n\nYou may start hating software engineering itself.\n\nTill the industry changes at a fundamental level, it is important to play the game and find stability.\n\nBut once you have that stability, don't keep playing only the game.\n\nMove a step forward to become a true engineer.\n\nMost people have forgotten how to imagine or dream, stuck in endless revision cycles of DSA and life's other commitments.\n\nEven with all the incredible AI tools at hand, people don't know what to build or what beautiful things to create.\n\nWhen you explore and tinker with the real world in a meaningful way, the universe tends to find you and reward you.\n\nEven if your work goes nowhere, you will still find a sense of purpose and direction in what you did, what you failed at, and what you learned.\n\nNot just that, the people who come after you will benefit from your journey too.\n\nThat's how the collective consciousness of humans moves forward.",
+        "engagement": 22,
+        "line_count": 34,
+        "language": "English",
+        "tags": [
+            "Job Search",
+            "Software Development"
+        ]
+    },
+    {
+        "text": "We might be slowly recreating the Java Enterprise Edition era\u2026 but this time for AI.\n\nA lot of the tooling in the AI space right now feels like it's being built faster than it's being understood.\n\nSomewhere along the way:\n\nA simple API call became an MCP server.\n\nA structured function call became tool orchestration.\n\nA while loop became an agent runtime SDK.\n\nA prompt became memory with vector stores, retrievers and planners.\n\nNow we are stuffing 20K to 50K tokens of instructions, tool schemas, role definitions, chat history, scratchpads, planner outputs etc into the context window\u2026 just to fetch the weather or hit an internal API.\n\nThis is context pollution.\n\nEvery extra token you add competes for attention inside the model. More context does not just cost more. It often performs worse. Important instructions get diluted by framework generated prompts, tool descriptions and latent scaffolding that you did not explicitly design.\n\nIf your agent just needs to:\ncall a DB\nhit an API\nretry until the output is valid\n\nThat is literally:\n\nwhile (not_done) {\ncall_model()\nmaybe_call_function()\n}\n\nModern models already support structured function calling. You can deterministically bind tools without inflating prompts or wrapping everything inside an orchestration layer.\n\nBut instead, we now have SDKs that abstract:\nthe loop\nthe memory\nthe planner\nthe executor\nthe router\nthe retriever\nthe evaluator\n\nOften to implement something that could have been written in 40 to 60 lines of code.\n\nNot all complexity is bad. But accidental complexity in something as probabilistic as LLM inference becomes architectural debt very quickly:\n\nHigher latency\nHigher token costs\nHarder debugging\nMore non determinism\nReduced controllability\n\nSometimes the most scalable agent framework is:\na clean prompt\na strict tool schema\na small retry loop\nand good observability\n\nAs AI moves from demos to infra, the leadership challenge is not adopting the newest framework. It is recognizing when not to.\n\nElegance here will increasingly look like:\nless prompt stuffing\nfewer layers\nexplicit control\nsmaller contexts\nand boring predictable loops...",
+        "engagement": 23,
+        "line_count": 56,
+        "language": "English",
+        "tags": [
+            "Artificial Intelligence",
+            "Software Development"
+        ]
+    },
+    {
+        "text": "A few months ago, I did not buy into the 'agentic' future. Today, almost all the code I write is agent-generated. The difference was not just better models.\n\nIt was:\n\u2022 Writing/adapting skills to encode senior-level thinking\n\u2022 Building custom agent harnesses for repeatable workflows\n\u2022 Running parallel agents\n\u2022 Adding real validation and quality gates\n\nAgentic engineering is not hype. It is a systems design problem.\nI wrote a detailed breakdown of what actually changed my mind, and explored the trends that are the most important to watch out for.\n\nRead for free via my friend link in the comments.",
+        "engagement": 24,
+        "line_count": 9,
+        "language": "English",
+        "tags": [
+            "Artificial Intelligence",
+            "Software Development"
+        ]
+    },
+    {
+        "text": "A few days ago, I shared a view that tools like Figma may gradually become less central with the rise of AI and agentic workflows. As expected, responses were mixed.\n\nPersonally, I spend far less time in Figma than I did a couple of years ago, especially for incremental product updates or greenfield projects. If I can visualize an interface in my mind or on a whiteboard/paper, I can usually vibecode a usable UI/UX mock in minutes, or a few hours at most for complex, multi-step flows. Once that's ready, I can get real-time feedback from product managers, architects, or designers directly on something that actually runs.\n\nThis approach already covers at least 80% of real-world scenarios.\n\nPrototyping in code feels fundamentally different. You experience the product as it behaves, not as a static file or guided walkthrough. That shift frees up time to think deeply about the overall experience and explore multiple directions, something that was often impractical earlier due to time and resource constraints.\n\nThat said, having a single source of truth for a design system still matters, and Figma serves that role well today. But that's also where its advantage seems to plateau. Once a design system exists, building directly in code using that system is far more efficient than recreating flows in Figma.\n\nA recent post by Nikita Bier captures just how capable agentic coding systems have become.\n\nAs a concrete example, I recently vibecoded a tool to replace Microsoft PowerPoint, generating presentations directly from code and rendering them via a web app, all in a few days. This was largely because opening PowerPoint, arranging slides, and manually managing context felt unnecessarily heavy. My code editor, wired to AI and MCP servers, already had full context on my work.\n\nCreating a presentation through code is now easier than creating one inside PowerPoint itself. I was able to generate clean layouts, transitions, and subtle motion effects entirely through AI-generated code, without a single manual edit.\n\nIt increasingly feels like anything that can be done digitally can now be done faster and better by going code-first, rather than relying on specialized, heavyweight software.",
+        "engagement": 28,
+        "line_count": 26,
+        "language": "English",
+        "tags": [
+            "Artificial Intelligence",
+            "Software Development"
+        ]
+    },
+    {
+        "text": "The capabilities have gotten really crazy in the last few weeks. But always remember, 'If you want to build something great, you must first understand what 'great' looks like'.\n\nGive a bunch of people the world's best agents and tools and still you'll mostly only see sloppy, undelightful and generic outcomes in many cases, just with a higher baseline to what's 'generic' compared to a few years ago.\n\nThe reason is because a lot of us use AI as a 'shortcut' to quickly get something done, over it being used as an 'amplifier' to execute YOUR vision of something great.\n\nDon't be tempted to use AI as your 'get rich quick scheme' equivalent to building stuff.",
+        "engagement": 23,
+        "line_count": 6,
+        "language": "English",
+        "tags": [
+            "Artificial Intelligence",
+            "Innovation"
+        ]
+    },
+    {
+        "text": "I've always been against courses that cost a kidney\u2026\n\nAnd promise:\n\n'\u20b910 crore job pakki.'\n'Dubai mein flat guaranteed.'\n'Bas 30 din mein life set.'\n\nBe serious.\n\nIf it was that easy, everyone would be in Burj Khalifa by now.\n\nFor years, I've said this:\n\nStop selling dreams.\nStart teaching skills.\n\nSo instead of complaining about fake claims and overpriced hype\u2026\n\nWe built something better.\n\n\ud83d\udc31 https://theskillcat.com\n\nTheSkillCat.\n\nBuilt with my friend Adya Bajpai who matches my ambition and grounds my madness - two girls who believe:\n\n\u2728 No fake income screenshots\n\u2728 No overnight crore promises\n\u2728 No FOMO drama\n\u2728 No emotional manipulation\n\n\u2013 Practical courses\n\u2013 Real mentorship\n\u2013 Live webinars\n\u2013 Career resources that actually make you smarter\n\nWe're not promising you a Dubai flat.\n\nWe're promising you clarity, leverage, and skill.\n\nAnd that's more powerful.\n\nBecause careers aren't built on hype.\n\nThey're built on competence.\n\nWelcome to TheSkillCat.\n\nWhere we sell growth - not fantasies. \ud83d\udc31\ud83d\udd25\n\nBuilding an empire alone is overrated and I really needed Adya Bajpai who believes in the vision even on days I question myself.\n\nThanks for turning my overthinking into roadmaps and my chaos into deadlines :)\n\nSo, are you ready?\n\nAffordable and quality education coming your way \ud83e\udec2\n\nHere's a picture of my website and the motivation behind this name :p",
+        "engagement": 85,
+        "line_count": 34,
+        "language": "English",
+        "tags": [
+            "Career Development",
+            "Career Growth"
+        ]
+    },
+    {
+        "text": "Another uncomfortable thought:\nIf work is your entire personality, then you're not living - you're being utilised.\nSome people don't experience time.\n\nThey consume it in slots.\nEven rest is 'well-deserved'.\nEven joy needs justification.\n\nThey don't sit with thoughts.\nThey schedule them.\n\nThe tragedy isn't working hard.\nThe tragedy is outsourcing meaning to a payslip.\n\nPhilosophers warned us about this long ago -\nwhen identity collapses into function, humans become tools that applaud their own usefulness.\n\nTitles feel permanent until they aren't.\nCalendars feel important until they stop filling themselves.\n\nAnd when work finally goes quiet - layoffs, burnout, weekends, retirement -\nthere's a strange silence no KPI prepares you for.\n\nBecause if you only know how to be productive,\nyou don't know how to be present.\n\nWork should sharpen you.\nNot replace you.\n\nA life that cannot slow down\nis not ambitious -\nit's afraid of stillness.",
+        "engagement": 52,
+        "line_count": 24,
+        "language": "English",
+        "tags": [
+            "Work Life Balance",
+            "Self Improvement"
+        ]
+    },
+    {
+        "text": "The kind of partner we all deserve + The kind of manager that approves such leaves :)\n\nOn a lighter note, Single people should get casual leaves for when they're bored with this kind of drama!\n\nPetition to introduce:\n\u2022 Single Leave\n\u2022 Bored Leave\n\u2022 Watching Others Be Happy Leave",
+        "engagement": 658,
+        "line_count": 6,
+        "language": "English",
+        "tags": [
+            "Humor",
+            "Human Resources"
+        ]
+    },
+    {
+        "text": "When one airline collapses\u2026 the others show their true colours.\nAnd unfortunately, it's not humanity. It's pricing strategy.\n\nWith IndiGo flights getting cancelled across sectors, thousands of passengers are stranded, panicking, and scrambling for alternatives.\nAnd what did the other airlines do?\n\nQuietly increase fares.\nNot by \u20b9500\u2026 but by \u20b95,000\u2013\u20b910,000+ in some routes.\n\nLook at Delhi \u2192 Mumbai today:\n\nThe same flights that were \u20b95k\u2013\u20b96k last week are suddenly \u20b924k\u2013\u20b925k+.\nNo festival.\nNo surge in fuel cost.\nJust people in trouble - and a perfect opportunity to profit.\n\nI know business is business.\nBut sometimes, basic humanity > revenue targets.\n\nImagine families trying to get home.\nStudents.\nPeople travelling for medical emergencies.\nOr someone who simply cannot afford a last-minute 2x fare overnight.\n\nIn moments like these, industries show what they're truly made of.\n\nA little empathy won't kill the quarterly numbers.\nBut it might restore faith in the system.\n\nWe need pricing regulations during crises.\nWe need accountability.\nWe need humanity.\n\nBecause when airlines turn a crisis into a revenue opportunity\u2026\nit's not 'dynamic pricing'.\nIt's just disappointing.",
+        "engagement": 1181,
+        "line_count": 26,
+        "language": "English",
+        "tags": [
+            "Customer Service",
+            "Business Growth"
+        ]
+    },
+    {
+        "text": "For years, I chased every milestone.\n \ud83d\udcbc Bigger title\n \ud83d\udcb0 Higher salary\n \ud83d\udcc8 Better company\n \ud83c\udfd9\ufe0f Fancy city\n\nBut every time I achieved one, I felt... nothing.\n\nJust a few days of excitement, followed by the same emptiness again.\nThen one day, I asked myself -\n'What if I stopped chasing and started living?'\nSo I did.\n\nI stopped trying to 'impress.'\nStarted learning slowly.\nStarted eating better.\nStarted walking without earphones.\nStarted saying 'no.'\nStarted choosing peace over people.\nAnd the irony?\n\nThe moment I stopped chasing success - it started finding me.\n Better work.\n Calmer mind.\n Real people.\n Healthier body.\n\nBecause when you stop running after what you think you want, life finally gives you what you actually need.\n\nIf you've been feeling exhausted lately - maybe it's not burnout.\nMaybe your soul just wants a break from pretending.",
+        "engagement": 93,
+        "line_count": 24,
+        "language": "English",
+        "tags": [
+            "Self Improvement"
+        ]
+    },
+    {
+        "text": "We spend half our lives thinking -\n'Once I get there, I'll be happy.'\n\nBut there is no 'there.'\nEvery goal you hit shifts the finish line.\nMaybe the real success is not in arrival,\nbut in learning to love the walk - even when it's uphill.",
+        "engagement": 61,
+        "line_count": 5,
+        "language": "English",
+        "tags": [
+            "Motivation"
+        ]
+    },
+    {
+        "text": "On LinkedIn, everyone is humble, grateful and blessed.\n\nIn real life, half of them won't even hold the elevator door for you.",
+        "engagement": 91,
+        "line_count": 2,
+        "language": "English",
+        "tags": [
+            "Humor",
+            "Career Development"
+        ]
+    },
+    {
+        "text": "I sometimes hate how we only post 'happy' moments here and I have always wanted to change it.\n\nSo, I am going to start with myself.\n\nNo, I didn't get a new job, cracked a new company, got 7 figure salaries etc.\n\nI just want to normalize being 'not delighted/excited' all the time.\n\nWe live in a world where everyone is 'grateful', 'honoured', and 'thrilled'.\nBut rarely do you see - 'tired', 'lost', or 'unsure'.\n\nWe all are humans, and we all feel things - not all days are good.\n\nYou know what's truly rare on LinkedIn?\nSomeone saying: 'I don't have it figured out, but I'm still trying.'\n\nSo, here I am -\n\nI am not doing great, have been fighting - 1 day at a time. I think I will get through it :)\n\nThere's nothing more motivational than being myself for me :)",
+        "engagement": 53,
+        "line_count": 15,
+        "language": "English",
+        "tags": [
+            "Mental Health",
+            "Self Improvement"
+        ]
+    },
+    {
+        "text": "Job hunting in India is not for the weak.\n\nYou'll see a post that says 'We're urgently hiring!'\nYou apply in 30 seconds.\nAnd they ghost you faster than your ex.\n\n'Easy Apply' feels like Tinder.\nYou swipe, they ignore.\nAnd somewhere, HR writes - 'We'll get back to you.'\n\nYou update your resume 47 times, change fonts, remove hobbies, add buzzwords like 'team player', 'growth mindset', and 'Excel wizard'\u2026\nStill no reply.\n\nMeanwhile on LinkedIn:\nPeople with 2 connections and 0 experience write -\n'I'm thrilled to announce I've joined Google.'\n\nAnd you're sitting there thinking -\nMaybe I should be 'thrilled' to announce that I'm still unemployed.\n\nBut here's the truth:\nYou're not lazy.\nYou're not behind.\nYou're just living in a country where 'experience required: 3 years' comes in intern listings.\n\nSo hang in there.\n\nBecause one day, you'll get that offer.\nAnd your 'We're happy to have you onboard' email will feel like a national award.",
+        "engagement": 257,
+        "line_count": 24,
+        "language": "English",
+        "tags": [
+            "Job Search",
+            "Career Growth"
+        ]
+    },
+    {
+        "text": "Just saw a LinkedIn Influencer with 'Organic Growth' written in the profile with 65K+ followers claiming that he can help you in growing your platform, copying the posts from other influencers.",
+        "engagement": 90,
+        "line_count": 1,
+        "language": "English",
+        "tags": [
+            "Career Development",
+            "Business Growth"
+        ]
+    },
+    {
+        "text": "Jobseekers, this one's for you.\n Every application, every interview, every follow-up\u2026 the pressure is immense.\n And I know what you're thinking: Am I not good enough? \n But let me tell you, this isn't about you or your skills. It's about a broken system where 60% of applicants never hear back. \n Your mental health is not worth sacrificing for a system that doesn't acknowledge your worth. \n Please remember, taking care of yourself is the real priority. \n Your dream job will come, but for now, breathe.",
+        "engagement": 347,
+        "line_count": 7,
+        "language": "English",
+        "tags": [
+            "Mental Health",
+            "Job Search"
+        ]
+    },
+    {
+        "text": "Looking for jobs on LinkedIn is like online dating: Full of promises, but in the end, you're just left ghosted.",
+        "engagement": 109,
+        "line_count": 1,
+        "language": "English",
+        "tags": [
+            "Career Development",
+            "Job Search"
+        ]
+    },
+    {
+        "text": "LinkedIn scams be like: 'Congratulations, you've been selected for a role you didn't even apply for!' \n The catch? Pay Rs. 50,000 for the honor.",
+        "engagement": 115,
+        "line_count": 2,
+        "language": "English",
+        "tags": [
+            "Job Scams"
+        ]
+    },
+    {
+        "text": "sapne dekhna achi baat hai,\nlekin job ka sapna dekh ke 'interested' likhna,\nyeh toh achi baat nahi hai na?",
+        "engagement": 545,
+        "line_count": 3,
+        "language": "Hinglish",
+        "tags": [
+            "Career Development",
+            "Job Search"
+        ]
+    },
+    {
+        "text": "Next time when I'll be reading some LinkedIn Influencer's story, I am starting from the last line.\nIf there's a link attached to it, it's most probably a fake one.\nSaves me time!",
+        "engagement": 188,
+        "line_count": 3,
+        "language": "English",
+        "tags": [
+            "Productivity",
+            "Career Development"
+        ]
+    },
+    {
+        "text": "Every time I poured my heart into 5-6 rounds of interviews and faced rejection, it felt like a punch in the gut. The sleepless nights, the endless preparation, all for nothing.\n\nBut looking back, I realize it wasn't nothing. It was the Universe's way of saying, 'Not this one, something better is on the way.'\n\nEvery single time, I've been shown why that rejection happened.\n\nDoors I thought I wanted to walk through were shut, only to have the right ones swing open.\n\nThe kind that aligned with my growth, my values, and my happiness.\n\nAt first, it stung. It hurt deeply. But now, when things don't go as planned, I don't panic.\n\nI don't question my worth. I sit back, breathe, and trust. The Universe knows.\n\nI know there's another plan waiting. Something bigger, better, and just for me.\n\nTo anyone feeling the weight of rejection: trust that the closed doors are protecting you from something you can't see right now.\n\nYour path is being cleared for something even more beautiful.",
+        "engagement": 206,
+        "line_count": 17,
+        "language": "English",
+        "tags": [
+            "Motivation"
+        ]
+    },
+    {
+        "text": "To everyone who's still looking for a job...\n\nI see you. I feel you.\n\nEvery rejection email feels like a punch in the gut, and every 'We'll get back to you' sounds more like 'You'll never hear from us.'\n\nBut I want you to know, you're not alone in this.\n\nAccording to a study, 80% of jobseekers struggle with anxiety and self-doubt during their search. It's normal to feel lost, but it's not the end.\n\nTake breaks, breathe, and remember, this doesn't define you. Your worth is not tied to an offer letter.\n\nYour mental health matters more than any job.",
+        "engagement": 899,
+        "line_count": 11,
+        "language": "English",
+        "tags": [
+            "Mental Health",
+            "Job Search"
+        ]
+    },
+    {
+        "text": "Sometimes, we forget that a company's brand name doesn't define someone's talent. It's easy to get caught up in the 'big company = big talent' mindset, but that's not always the case.\n\nI've had the privilege of working with people from smaller companies (lesser known) who blow me away with their skills and dedication. They don't need a fancy title or a famous brand behind them to prove their worth.\n\nI've seen the other side too\u2014people in top-tier companies feeling lost, overwhelmed, or stuck, even though the world sees them as 'successful'.\n\nLet's stop attaching someone's value to the company they work for. Freshers especially need to hear this\u2014skills are what matter, not the size of the company behind them.\n\nAt the end of the day, happiness and growth don't come from a brand name, they come from doing what you love and constantly improving your craft.",
+        "engagement": 166,
+        "line_count": 6,
+        "language": "English",
+        "tags": [
+            "Self Improvement",
+            "Career Growth"
+        ]
+    },
+    {
+        "text": "So when I left a toxic work environment, I told my manager a simple thing and felt so good \ud83d\ude2f\n\nI just said-\n\n'Hope your son gets a manager like you.\nI hope that the manager behaves the same way as you did with me.\nThank you.'\n\nNow tell me 1 thing-\n\nShe always said that she was a great manager.\nWhy will she get offended?\n\nI just told her that I wish her son would get a manager like she was.\n\nIf you felt bad, then that means you were a bad manager and now you know it. \ud83e\b80\n\nIf you feel good, then take it as a blessing for your son and you'll really want someone to treat your son/daughter in the same way.\n\nShe cannot be even angry with me else it'll prove that she was not a 'great' manager.\n\nMuskan - 1\nManager - 0\n\nMuskan -> Aura +100000000\n\n(Fictional message unfortunately :(\n)\n\nHope you all become the people that your sons/daughters will like to work under \ud83d\ude4f\n\nThere are a lot of bad people/things, bring a small change and break the chain :)",
+        "engagement": 1111,
+        "line_count": 17,
+        "language": "English",
+        "tags": [
+            "Mental Health",
+            "Leadership"
+        ]
+    }
+]
